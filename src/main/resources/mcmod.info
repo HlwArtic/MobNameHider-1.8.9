@@ -1,0 +1,15 @@
+[
+{
+  "modid": "mobnamehider",
+  "name": "Mob Name Hider",
+  "description": "Hide the name tags of the mobs you choose. Open the settings with /mobnames.",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "url": "",
+  "authorList": [],
+  "credits": "",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]
