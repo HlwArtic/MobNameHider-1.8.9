@@ -5,6 +5,8 @@ Works with OptiFine.
 
 UI kinda sucks rn but yea.
 
+Download- https://github.com/HlwArtic/Mob_Name_Hider-1.8.9/releases/download/mod/MobNameHider.jar
+
 
 
 
